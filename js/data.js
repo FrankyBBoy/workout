@@ -7,6 +7,8 @@ export const LEVELS = ["", "Débutant", "Intermédiaire", "Avancé"];
 export const data = {
   categories: [],   // ordre d'affichage des catégories
   exercises: [],    // liste des exercices, triée par catégorie
+  generator: null,  // règles du générateur de programme
+  standards: null,  // repères de force (onglet Progression)
   guide: null,      // contenu de l'onglet Guide
   progressions: [], // chaînes de progression (voir progress.js)
   families: [],     // familles de l'arbre de compétences (voir tree.js)
@@ -21,8 +23,10 @@ async function getJSON(path) {
 }
 
 export async function loadData() {
-  const [ex, guide, prog] = await Promise.all([
+  const [ex, gen, std, guide, prog] = await Promise.all([
     getJSON("data/exercises.json"),
+    getJSON("data/generator.json"),
+    getJSON("data/standards.json"),
     getJSON("data/guide.json"),
     getJSON("data/progressions.json"),
   ]);
@@ -32,6 +36,8 @@ export async function loadData() {
     .slice()
     .sort((a, b) => data.categories.indexOf(a.category) - data.categories.indexOf(b.category));
   data.exercises.forEach((e) => byId.set(e.id, e));
+  data.generator = gen;
+  data.standards = std;
   data.guide = guide;
   data.progressions = prog.chains;
   data.families = prog.families || [];

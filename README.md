@@ -7,7 +7,7 @@ Même architecture que [calithenics-workout](https://github.com/FrankyBBoy/calit
 ## État
 
 1. **Base, bibliothèque et guide** : fait (onglets Exercices et Guide).
-2. **Programme et progression** : générateur de semaine (2 à 5 séances, environ 1 h), onglet Mon programme avec minuteur, onglet Progression (repères de force, calculatrice de 1RM, disques à mettre sur la barre).
+2. **Programme et progression** : fait. Générateur de semaine (2 à 5 séances, 45 min à 1 h 15), onglet Programme avec minuteur et séries d'approche, onglet Progression (kg ou lb, 1RM, repères de force, disques à mettre sur la barre).
 3. **Journal des charges** : saisie des séries, prochaine charge proposée, historique, export et import.
 
 ## Structure
@@ -20,6 +20,8 @@ icons/                icônes de l'app
 css/styles.css        styles et thèmes clair / sombre
 data/
   exercises.json      catégories + tous les exercices
+  generator.json      règles du générateur de programme
+  standards.json      repères de force (multiples du poids de corps)
   guide.json          contenu de l'onglet Guide
   progressions.json   familles et échelles de progression
 js/
@@ -31,6 +33,11 @@ js/
   progress.js         échelles de progression dans les fiches
   storage.js          données du navigateur (localStorage)
   guide.js            onglet Guide
+  plan.js             onglet Programme : réglages, semaine, séance du jour
+  generator.js        génération du programme, remplacement, durée, volume
+  timer.js            minuteur de repos
+  tools.js            onglet Progression : réglages, 1RM, repères, disques
+  units.js            kg / lb, arrondis, disques, séries d'approche
 ```
 
 ## Ajouter ou modifier un exercice
@@ -64,9 +71,21 @@ python3 -m http.server 8000
 
 puis ouvre http://localhost:8000.
 
+## Générateur de programme
+
+`data/generator.json` décrit les répartitions (`splits`, par nombre de séances), les types de jour (`dayTypes`) et leurs places. Une place s'écrit `RÔLE:clé` : `P` principal, `S` secondaire, `A` accessoire ; la clé est une famille de mouvement (`squat`, `charniere`…) ou une catégorie précédée de `@` (`@Biceps`). Plusieurs choix se séparent par `|`.
+
+Règles : au plus un mouvement de charnière lourd par séance (`heavyHinge`), pas de doublon dans une séance, on évite de répéter un exercice dans la semaine, les mouvements de base à la barre (`canonical`) en premier pour un débutant. La séance est ensuite ajustée à la durée choisie (moins d'accessoires, puis une série de moins).
+
 ## Données du navigateur
 
-La variante retenue pour chaque progression (« ma variante ») est dans `localStorage`, clé `muscu_progression`, sous la forme `{ idDeChaîne: idExercice }`.
+Tout reste dans `localStorage` :
+
+- `muscu_progression` : variante retenue par progression, `{ idDeChaîne: idExercice }`.
+- `muscu_profil` : unité, poids de corps, sexe pour les repères, réglages du programme, maximums saisis.
+- `muscu_programme` : programme de la semaine (format décrit dans `js/generator.js`).
+- `muscu_fait` : cases cochées par jour.
+- `muscu_charges` : charge de travail des mouvements principaux, `{ id: { v, u } }`.
 
 ## Mode hors ligne
 

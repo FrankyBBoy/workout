@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Musculation – Exercices et guide</title>
-<meta name="description" content="Exercices de musculation à la barre, aux haltères et à la cage, progressions et guide d’entraînement force et hypertrophie.">
+<meta name="description" content="Exercices de musculation à la barre, aux haltères et à la cage, générateur de programme (2 à 5 séances), outils de progression et guide d’entraînement force et hypertrophie.">
 <meta name="theme-color" content="#c92a2a">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -24,7 +24,13 @@
     <button class="tab on" id="t1" role="tab" aria-selected="true" aria-controls="arbre" data-hash="exercices">
       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10v4M6 7v10M18 7v10M21 10v4M6 12h12"/></svg><span>Exercices</span>
     </button>
-    <button class="tab" id="t2" role="tab" aria-selected="false" aria-controls="guide" tabindex="-1" data-hash="guide">
+    <button class="tab" id="t2" role="tab" aria-selected="false" aria-controls="plan" tabindex="-1" data-hash="programme">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg><span>Programme</span>
+    </button>
+    <button class="tab" id="t3" role="tab" aria-selected="false" aria-controls="outils" tabindex="-1" data-hash="progression">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 19h16M6 16l4-5 3 3 5-7"/></svg><span>Progression</span>
+    </button>
+    <button class="tab" id="t4" role="tab" aria-selected="false" aria-controls="guide" tabindex="-1" data-hash="guide">
       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h7"/></svg><span>Guide</span>
     </button>
   </div>
@@ -37,7 +43,9 @@
 </div>
 <main id="contenu" tabindex="-1">
   <section class="panel" id="arbre" role="tabpanel" aria-labelledby="t1"></section>
-  <section class="panel" id="guide" role="tabpanel" aria-labelledby="t2" hidden></section>
+  <section class="panel" id="plan" role="tabpanel" aria-labelledby="t2" hidden></section>
+  <section class="panel" id="outils" role="tabpanel" aria-labelledby="t3" hidden></section>
+  <section class="panel" id="guide" role="tabpanel" aria-labelledby="t4" hidden></section>
 </main>
 </body>
 </html>

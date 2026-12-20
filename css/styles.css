@@ -360,3 +360,23 @@ summary:focus-visible { outline-offset: -3px; border-radius: 12px; }
 .guide-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
 .guide-table th, .guide-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .guide-table th { color: var(--muted); font-weight: 600; font-size: .8rem; }
+
+/* ---------- Mon programme ---------- */
+.prog-sum { margin: 12px 0 4px; line-height: 1.4; }
+.day-chips { padding-top: 4px; margin-bottom: 6px; }
+.wu { margin: 0 0 12px; padding: 10px; border: 1px solid var(--line); border-radius: 10px; }
+.wu-label { display: flex; flex-direction: column; gap: 4px; font-size: .85rem; color: var(--muted); margin-bottom: 6px; }
+.wu-in, .form input[type="number"] {
+  padding: 8px; min-height: 44px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--card); color: var(--text); font: inherit; max-width: 160px;
+}
+
+/* ---------- Progression ---------- */
+.big { font-size: 1.05rem; margin: 8px 0; }
+.plates { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
+.plate {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; padding: 0 8px;
+  border-radius: 8px; background: var(--accent); color: var(--on-accent); font-weight: 700;
+}
+.std-row { border-bottom: 1px solid var(--line); padding: 4px 0 8px; }
+.std-out p { margin: 4px 0; }

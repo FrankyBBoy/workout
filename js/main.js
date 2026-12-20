@@ -1,15 +1,17 @@
 // Point d'entrée : charge les données puis branche les onglets.
 import { loadData } from "./data.js";
 import { renderGuide } from "./guide.js";
+import { initPlan, renderPlan, hasProgram } from "./plan.js";
+import { initTools, renderTools } from "./tools.js";
 import { initLadderUI } from "./progress.js";
 import { initTree, renderTree } from "./tree.js";
 
 // Onglets dans l'ordre d'affichage, avec leur panneau.
-const TABS = ["t1", "t2"];
-const PANELS = ["arbre", "guide"];
-// Adresse de chaque onglet (#exercices, #guide) : le bouton Retour fonctionne.
-const HASHES = ["exercices", "guide"];
-const scrollPos = [0, 0];
+const TABS = ["t1", "t2", "t3", "t4"];
+const PANELS = ["arbre", "plan", "outils", "guide"];
+// Adresse de chaque onglet : le bouton Retour fonctionne.
+const HASHES = ["exercices", "programme", "progression", "guide"];
+const scrollPos = [0, 0, 0, 0];
 let current = 1;
 
 function tabFromHash() {
@@ -37,6 +39,8 @@ function tab(n) {
   PANELS.forEach((id, i) => { document.getElementById(id).hidden = n !== i + 1; });
   const name = HASHES[n - 1];
   if (name === "exercices") renderTree();
+  if (name === "programme") { hasProgram(); renderPlan(); }
+  if (name === "progression") renderTools();
   if (name === "guide") renderGuide();
   // Retrouve la position de défilement de l'onglet au retour.
   if (n !== current) window.scrollTo(0, scrollPos[n - 1]);
@@ -67,6 +71,8 @@ async function start() {
     return;
   }
   initLadderUI();
+  initPlan();
+  initTools();
   initTree();
   TABS.forEach((id, i) => { document.getElementById(id).onclick = () => go(i + 1); });
   window.addEventListener("hashchange", () => {
