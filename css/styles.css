@@ -178,7 +178,7 @@ summary:focus-visible { outline-offset: -3px; border-radius: 12px; }
   width: 44px; height: 48px; margin-left: -4px; cursor: pointer;
 }
 .check { width: 26px; height: 26px; margin: 0; accent-color: var(--accent); cursor: pointer; }
-.item.fait summary > span:first-child { text-decoration: line-through; opacity: .6; }
+.item.fait > details > summary > span:first-child { text-decoration: line-through; opacity: .6; }
 .info { margin-bottom: 12px; }
 .info summary { font-weight: 500; color: var(--muted); }
 .actions {

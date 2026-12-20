@@ -136,7 +136,7 @@ export function logHTML(id, plan, i) {
       '<input type="number" inputmode="decimal" min="0" step="' + step + '" class="log-w" value="' + w + '" placeholder="' + u + '"></label>' +
       '<span aria-hidden="true">×</span>' +
       '<label><span class="sr-only">Reps série ' + (k + 1) + "</span>" +
-      '<input type="number" inputmode="numeric" min="0" step="1" class="log-r" value="' + r + '" placeholder="' + (range ? range[1] : "reps") + '"></label></div>';
+      '<input type="number" inputmode="numeric" min="0" step="1" class="log-r" value="' + r + '" placeholder="reps"></label></div>';
   }
   h += '</div><button type="button" class="btn log-save" data-save="' + i + '">' + (todayEntry ? "Mettre à jour" : "Enregistrer") + "</button>" +
     '<p class="muted log-status" role="status">' + (todayEntry ? "Noté aujourd’hui ✓" : "") + "</p></div>";
