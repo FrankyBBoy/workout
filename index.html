@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Musculation – Exercices et guide</title>
+<meta name="description" content="Exercices de musculation à la barre, aux haltères et à la cage, progressions et guide d’entraînement force et hypertrophie.">
+<meta name="theme-color" content="#c92a2a">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Musculation">
+<link rel="preload" href="data/exercises.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<script type="module" src="js/main.js"></script>
+<script src="js/pwa.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+  <h1>Musculation</h1>
+  <p>Barre, haltères, cage et banc. Touche un exercice pour voir sa fiche : exécution, sécurité, séries selon ton objectif et vidéo.</p>
+  <div class="tabs" role="tablist" aria-label="Sections">
+    <button class="tab on" id="t1" role="tab" aria-selected="true" aria-controls="arbre" data-hash="exercices">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 10v4M6 7v10M18 7v10M21 10v4M6 12h12"/></svg><span>Exercices</span>
+    </button>
+    <button class="tab" id="t2" role="tab" aria-selected="false" aria-controls="guide" tabindex="-1" data-hash="guide">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5M8 7h7"/></svg><span>Guide</span>
+    </button>
+  </div>
+</header>
+<div class="bar" id="bar" role="search">
+  <label class="sr-only" for="q">Rechercher un exercice</label>
+  <input id="q" type="search" placeholder="Rechercher dans tous les exercices…" autocomplete="off">
+  <div class="chips" id="chips" role="group" aria-label="Famille"></div>
+  <p class="sr-only" id="count" aria-live="polite"></p>
+</div>
+<main id="contenu" tabindex="-1">
+  <section class="panel" id="arbre" role="tabpanel" aria-labelledby="t1"></section>
+  <section class="panel" id="guide" role="tabpanel" aria-labelledby="t2" hidden></section>
+</main>
+</body>
+</html>

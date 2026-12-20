@@ -1,0 +1,172 @@
+{
+  "objectives": [
+    {
+      "title": "Mixte : force et volume (par défaut)",
+      "sets": "3–5 séries sur les mouvements principaux, 2–4 sur les accessoires",
+      "reps": "3–6 reps sur les principaux, 8–15 sur les accessoires",
+      "tempo": "Descente contrôlée de 2 à 3 s, montée franche",
+      "rest": "2–4 min sur les principaux, 60–120 s sur les accessoires",
+      "why": "Les séries lourdes et courtes développent surtout la force ; les séries plus longues proches de l’échec développent surtout le muscle. Les combiner dans la même semaine donne les deux.",
+      "when": "Tu veux devenir plus fort et prendre du muscle. C’est le meilleur choix pour la plupart des gens."
+    },
+    {
+      "title": "Force",
+      "sets": "3–5 séries lourdes par mouvement principal",
+      "reps": "1–5 reps, environ 80 à 90 % du maximum (1RM)",
+      "tempo": "Descente contrôlée, montée la plus rapide possible en gardant la technique",
+      "rest": "3–5 min",
+      "why": "Soulever lourd apprend au système nerveux à recruter plus de fibres en même temps. Le repos long permet de garder la même charge sur chaque série. L’ACSM recommande environ 80 % du 1RM, 2 à 3 séries par exercice, pour la force.",
+      "when": "Tu veux soulever plus lourd au squat, au développé et au soulevé de terre."
+    },
+    {
+      "title": "Hypertrophie (volume musculaire)",
+      "sets": "3–4 séries par exercice, environ 10 à 20 séries par muscle et par semaine",
+      "reps": "6–12 reps sur les composés, 10–20 sur l’isolation",
+      "tempo": "Descente de 2 à 3 s, sentir l’étirement en bas",
+      "rest": "90 s à 3 min : assez pour refaire presque autant de reps à la série suivante",
+      "why": "Le muscle grossit surtout grâce au nombre de séries difficiles (proches de l’échec) par semaine. Au-delà d’environ 10 séries par muscle, le gain continue mais ralentit.",
+      "when": "Ton but premier est la taille des muscles et l’apparence."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Bases à connaître",
+      "items": [
+        {
+          "title": "Reps en réserve (RIR) et effort (RPE)",
+          "html": "<p>Le RIR est le nombre de reps que tu pourrais encore faire proprement à la fin d’une série. RIR 0 = tu ne peux plus faire une seule rep.</p><div class=\"tw\"><table class=\"guide-table\"><tr><th scope=\"col\">RIR</th><th scope=\"col\">RPE</th><th scope=\"col\">Usage</th></tr><tr><td>0</td><td>10</td><td>Isolation, dernière série seulement</td></tr><tr><td>1–2</td><td>8–9</td><td>Hypertrophie, accessoires</td></tr><tr><td>2–3</td><td>7–8</td><td>Mouvements principaux lourds</td></tr><tr><td>3–4</td><td>6–7</td><td>Technique, semaine de décharge</td></tr></table></div><p>Au début, on se trompe souvent de 2 ou 3 reps. Filme-toi ou finis parfois une série d’accessoire jusqu’à l’échec pour calibrer. Si la première série tombe hors de la cible, corrige la charge d’environ 2 % par demi-point d’effort (<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5877330\" target=\"_blank\" rel=\"noopener\">Helms et coll., 2018</a>).</p>"
+        },
+        {
+          "title": "Pourcentage du maximum (1RM) et reps",
+          "html": "<p>Le 1RM est la charge que tu peux soulever une seule fois. Pas besoin de le tester : une série de 2 à 8 reps permet de l’estimer.</p><div class=\"tw\"><table class=\"guide-table\"><tr><th scope=\"col\">% du 1RM</th><th scope=\"col\">Reps maximum</th></tr><tr><td>100 %</td><td>1</td></tr><tr><td>95 %</td><td>2</td></tr><tr><td>93 %</td><td>3</td></tr><tr><td>90 %</td><td>4</td></tr><tr><td>87 %</td><td>5</td></tr><tr><td>85 %</td><td>6</td></tr><tr><td>83 %</td><td>7</td></tr><tr><td>80 %</td><td>8</td></tr><tr><td>77 %</td><td>9</td></tr><tr><td>75 %</td><td>10</td></tr><tr><td>70 %</td><td>12</td></tr></table></div><p>Table de la <a href=\"https://dxpprod.nsca.com/contentassets/61d813865e264c6e852cadfe247eae52/nsca_training_load_chart.pdf\" target=\"_blank\" rel=\"noopener\">NSCA</a>. Ce sont des moyennes : selon les personnes et les exercices, l’écart peut être de plusieurs reps.</p>"
+        },
+        {
+          "title": "Lire un tempo",
+          "html": "<p>Le tempo s’écrit avec 4 chiffres : descente – pause en bas – montée – pause en haut, en secondes.</p><p>Exemple : <b>3-1-X-0</b> = descente de 3 s, pause de 1 s en bas, montée aussi rapide que possible (X), aucune pause en haut. En musculation, une descente contrôlée de 2 à 3 s suffit presque toujours.</p>"
+        },
+        {
+          "title": "Faut-il aller jusqu’à l’échec ?",
+          "html": "<p>Non, pas sur les mouvements lourds. S’entraîner jusqu’à l’échec n’a pas donné de meilleurs résultats de façon constante chez l’adulte en santé (<a href=\"https://acsm.org/resistance-training-guidelines-update-2026/\" target=\"_blank\" rel=\"noopener\">ACSM 2026</a>), et augmente la fatigue et le risque de mauvaise technique.</p><ul><li><b>Principaux</b> (squat, développé, soulevé de terre) : garde 1 à 3 reps en réserve.</li><li><b>Accessoires et isolation</b> : 0 à 2 reps en réserve, l’échec occasionnel est sans danger.</li></ul>"
+        },
+        {
+          "title": "Repos entre les séries",
+          "html": "<ul><li><b>Mouvements principaux lourds :</b> 2 à 5 min. Environ 3 min est un bon repère, comme dans <a href=\"https://stronglifts.com/stronglifts-5x5/workout-program/\" target=\"_blank\" rel=\"noopener\">StrongLifts 5×5</a>.</li><li><b>Composés secondaires :</b> 90 s à 2 min.</li><li><b>Isolation :</b> 60 à 90 s.</li></ul><p>Un repos trop court fait perdre des reps à la série suivante, donc du volume utile. En cas de doute, repose-toi un peu plus.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Une séance complète",
+      "items": [
+        {
+          "title": "Les 6 blocs d’une séance d’une heure",
+          "html": "<div class=\"tw\"><table class=\"guide-table\"><tr><th scope=\"col\">Bloc</th><th scope=\"col\">Durée</th><th scope=\"col\">Contenu</th></tr><tr><td>1. Préparation générale</td><td>3–5 min</td><td>Cardio léger ou sauts étoile</td></tr><tr><td>2. Mobilité</td><td>3–5 min</td><td>2 exercices pour les articulations du jour</td></tr><tr><td>3. Séries d’approche</td><td>5 min</td><td>Montée progressive vers la charge du jour</td></tr><tr><td>4. Travail principal</td><td>15–20 min</td><td>1 ou 2 mouvements lourds, 3–6 reps</td></tr><tr><td>5. Accessoires</td><td>20–25 min</td><td>3 ou 4 exercices, 8–15 reps</td></tr><tr><td>6. Retour au calme</td><td>5 min</td><td>2 ou 3 étirements statiques</td></tr></table></div><p>Les mouvements lourds et techniques viennent toujours en premier, quand tu es frais. L’isolation et le gainage viennent à la fin.</p>"
+        },
+        {
+          "title": "Séries d’approche",
+          "html": "<p>Avant le premier mouvement lourd, monte progressivement jusqu’à la charge de travail. Exemple pour un squat à 100 kg :</p><div class=\"tw\"><table class=\"guide-table\"><tr><th scope=\"col\">Série</th><th scope=\"col\">Charge</th><th scope=\"col\">Reps</th></tr><tr><td>1</td><td>Barre vide (20 kg)</td><td>8–10</td></tr><tr><td>2</td><td>50 kg (≈ 50 %)</td><td>5</td></tr><tr><td>3</td><td>70 kg (≈ 70 %)</td><td>3</td></tr><tr><td>4</td><td>85 kg (≈ 85 %)</td><td>1–2</td></tr><tr><td>Travail</td><td>100 kg</td><td>3 × 5</td></tr></table></div><p>Une approche qui va jusqu’à environ 80 % de la charge du jour a donné de meilleurs résultats qu’une approche très légère (<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7558980\" target=\"_blank\" rel=\"noopener\">Ribeiro et coll., 2020</a>). Pour le 2<sup>e</sup> mouvement lourd de la séance, 1 ou 2 séries d’approche suffisent.</p>"
+        },
+        {
+          "title": "Échauffement, mobilité, étirements",
+          "html": "<ul><li><b>Avant :</b> échauffement général, puis mobilité dynamique (mouvements, pas de positions tenues).</li><li><b>Après :</b> étirements statiques de 30 à 60 s.</li></ul><p>Les étirements statiques faits juste avant de soulever réduisent la force maximale d’environ 5 % en moyenne, surtout au-delà de 45 s par muscle (<a href=\"https://www.anatomytrains.com/wp-content/uploads/manual/meta-analysis.pdf\" target=\"_blank\" rel=\"noopener\">Simic et coll., 2012</a>). Garde-les pour la fin.</p>"
+        },
+        {
+          "title": "Gagner du temps avec les supersets",
+          "html": "<p>Un superset enchaîne deux exercices de muscles opposés (par exemple un développé incliné aux haltères et un rowing poitrine appuyée), avec le repos après le deuxième. La séance reste sous l’heure.</p><p>Garde les supersets pour les accessoires : sur un squat ou un soulevé de terre lourd, prends ton repos complet.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Composer sa semaine",
+      "items": [
+        {
+          "title": "Les familles de mouvements",
+          "html": "<p>Une semaine équilibrée couvre toutes ces familles :</p><ul><li><b>Squat :</b> squat arrière, squat avant, goblet squat.</li><li><b>Charnière de hanche :</b> soulevé de terre, roumain, hip thrust.</li><li><b>Unilatéral :</b> fentes, squat bulgare.</li><li><b>Poussée horizontale :</b> développé couché, dips.</li><li><b>Poussée verticale :</b> développé militaire.</li><li><b>Tirage vertical :</b> tractions.</li><li><b>Tirage horizontal :</b> rowings.</li><li><b>Gainage :</b> roue abdominale, relevés, marche du fermier.</li></ul>"
+        },
+        {
+          "title": "Combien de séries par semaine ?",
+          "html": "<div class=\"tw\"><table class=\"guide-table\"><tr><th scope=\"col\">Niveau</th><th scope=\"col\">Séries difficiles par muscle et par semaine</th></tr><tr><td>Débutant</td><td>6–10</td></tr><tr><td>Intermédiaire</td><td>10–15</td></tr><tr><td>Avancé</td><td>12–20</td></tr></table></div><p>Le point de départ recommandé est d’environ 10 séries par muscle et par semaine (<a href=\"https://acsm.org/resistance-training-guidelines-update-2026/\" target=\"_blank\" rel=\"noopener\">ACSM 2026</a>). Plus de volume aide encore la masse, avec des gains qui ralentissent ; pour la force, le gain plafonne vers 4 à 5 séries et la fréquence compte davantage (<a href=\"https://sportrxiv.org/index.php/server/preprint/download/460/967/908\" target=\"_blank\" rel=\"noopener\">Pelland et coll., 2024</a>). Ces plages sont des repères : monte seulement si tu récupères bien.</p><p>Une série indirecte compte pour une demi-série : un développé couché compte à moitié pour les triceps.</p>"
+        },
+        {
+          "title": "Répartitions selon le nombre de séances",
+          "html": "<div class=\"tw\"><table class=\"guide-table\"><tr><th scope=\"col\">Séances</th><th scope=\"col\">Répartition</th><th scope=\"col\">Exemple</th></tr><tr><td>2</td><td>Corps entier A / B</td><td>Lun A, jeu B</td></tr><tr><td>3</td><td>Corps entier A / B en alternance</td><td>Lun A, mer B, ven A, puis B, A, B</td></tr><tr><td>4</td><td>Haut / Bas, deux fois</td><td>Lun Haut, mar Bas, jeu Haut, ven Bas</td></tr><tr><td>5</td><td>Haut / Bas + Poussée / Tirage / Jambes</td><td>Lun Haut, mar Bas, jeu Poussée, ven Tirage, sam Jambes</td></tr></table></div><p>Dans tous les cas, chaque grand muscle est travaillé au moins deux fois par semaine, comme le recommande l’ACSM. Deux fois fait mieux qu’une pour la masse (<a href=\"https://pubmed.ncbi.nlm.nih.gov/27102172/\" target=\"_blank\" rel=\"noopener\">Schoenfeld et coll., 2016</a>) ; deux ou trois fois donnent des résultats semblables à volume égal (<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6724585\" target=\"_blank\" rel=\"noopener\">Lasevicius et coll., 2019</a>).</p><p>Débutant : 3 séances suffisent pour progresser vite. 5 séances demandent une bonne récupération (sommeil, alimentation).</p>"
+        },
+        {
+          "title": "Les règles d’équilibre",
+          "html": "<ul><li>Autant de séries de tirage que de poussée sur la semaine.</li><li>Au plus un mouvement de charnière lourd (soulevé de terre et variantes) par séance, et pas deux jours de suite.</li><li>Au moins 48 h entre deux séances lourdes du même mouvement.</li><li>Lourd et technique au début de la séance, isolation à la fin.</li></ul>"
+        }
+      ]
+    },
+    {
+      "title": "Guide de progression",
+      "items": [
+        {
+          "title": "Comment on progresse avec des poids",
+          "html": "<p>En calisthénie, on progresse en changeant d’exercice (pompe, puis pompe archer). Avec des poids, on garde le même exercice et on <b>augmente la charge</b> : c’est la surcharge progressive.</p><p>Le guide a quatre parties : ton niveau, la méthode de charge qui va avec, les échelles de mouvements pour apprendre la technique, et des repères de force.</p>"
+        },
+        {
+          "title": "1. Ton niveau",
+          "html": "<div class=\"tw\"><table class=\"guide-table\"><tr><th scope=\"col\">Niveau</th><th scope=\"col\">Comment le reconnaître</th><th scope=\"col\">Méthode</th></tr><tr><td>Débutant</td><td>La charge monte presque à chaque séance</td><td>Progression linéaire</td></tr><tr><td>Intermédiaire</td><td>La charge monte d’une semaine ou d’un cycle à l’autre</td><td>Double progression, étapes ou cycles</td></tr><tr><td>Avancé</td><td>Les progrès se comptent en mois</td><td>Blocs et reps en réserve</td></tr></table></div><p>Le niveau dépend de la vitesse de tes progrès, pas du nombre d’années. Quelqu’un qui revient après une pause peut redevenir « débutant » quelques semaines.</p>"
+        },
+        {
+          "title": "2. Débutant : progression linéaire",
+          "html": "<ul><li><b>Mouvements principaux :</b> 3 séries de 5. Si toutes les reps sont réussies, ajoute la charge à la séance suivante : environ 2,5 kg (5 lb) au haut du corps, 2,5 à 5 kg (5 à 10 lb) au squat et au soulevé de terre (<a href=\"https://stronglifts.com/stronglifts-5x5/workout-program/\" target=\"_blank\" rel=\"noopener\">StrongLifts</a>, <a href=\"https://barbell-logic.com/starting-strength-novice-linear-progression/\" target=\"_blank\" rel=\"noopener\">progression linéaire</a>).</li><li><b>Charge de départ :</b> une charge que tu pourrais soulever environ 10 fois proprement.</li><li><b>En cas d’échec :</b> refais la même charge. Après 3 échecs de suite, recule de 10 % et remonte.</li><li><b>Fin de cette phase :</b> la charge ne monte plus d’une séance à l’autre malgré un bon sommeil et une bonne alimentation.</li></ul>"
+        },
+        {
+          "title": "3. Tous niveaux : double progression",
+          "html": "<p>C’est la méthode des accessoires, et la suite naturelle après la phase débutant.</p><ol><li>Choisis une plage de reps (par exemple 8 à 12) et une cible de reps en réserve (par exemple 1 à 2).</li><li>Garde la même charge et ajoute des reps d’une séance à l’autre.</li><li>Quand tu fais le haut de la plage sur toutes les séries, monte la charge du plus petit pas possible et repars du bas de la plage.</li></ol><p>Exemple : 3 × 8 à 20 kg, puis 3 × 10, puis 3 × 12, puis 3 × 8 à 22,5 kg. Avec des haltères, le pas dépend de tes haltères réglables ; ajouter des reps avant la charge est alors encore plus utile (<a href=\"https://rippedbody.com/progression/\" target=\"_blank\" rel=\"noopener\">RippedBody</a>).</p>"
+        },
+        {
+          "title": "4. Intermédiaire : étapes ou cycles",
+          "html": "<p><b>Étapes (inspiré de GZCLP) :</b> le mouvement principal passe de 5×3 à 6×2 puis 10×1 à charge égale quand tu échoues, avant de recommencer à 5×3 un peu plus léger. Le secondaire passe de 3×10 à 3×8 puis 3×6 (<a href=\"https://www.liftosaur.com/programs/gzclp\" target=\"_blank\" rel=\"noopener\">GZCLP</a>).</p><p><b>Cycles de 3 semaines (inspiré de 5/3/1) :</b> sur une charge de travail égale à 90 % de ton 1RM :</p><div class=\"tw\"><table class=\"guide-table\"><tr><th scope=\"col\">Semaine</th><th scope=\"col\">Séries</th></tr><tr><td>1</td><td>65 % × 5, 75 % × 5, 85 % × 5 ou plus</td></tr><tr><td>2</td><td>70 % × 3, 80 % × 3, 90 % × 3 ou plus</td></tr><tr><td>3</td><td>75 % × 5, 85 % × 3, 95 % × 1 ou plus</td></tr></table></div><p>La dernière série se fait avec le plus de reps propres possible, sans aller à l’échec. Après chaque cycle, ajoute 2,5 kg (5 lb) au haut du corps et 5 kg (10 lb) au bas (<a href=\"https://thefitness.wiki/5-3-1-primer/\" target=\"_blank\" rel=\"noopener\">5/3/1</a>).</p>"
+        },
+        {
+          "title": "5. Avancé : blocs et reps en réserve",
+          "html": "<ul><li>Blocs de 4 à 6 semaines : le volume monte d’abord, puis l’intensité, puis une semaine plus légère.</li><li>La charge du jour s’ajuste au ressenti avec les reps en réserve, plutôt qu’à un pourcentage fixe.</li><li>On travaille souvent ses points faibles avec des variantes (squat avec pause, développé avec pause).</li></ul>"
+        },
+        {
+          "title": "6. La semaine de décharge",
+          "html": "<p>Une semaine plus légère laisse la fatigue retomber. Fais-en une toutes les 4 à 8 semaines, ou plus tôt si les charges baissent, si le sommeil se dégrade ou si les articulations font mal.</p><ul><li>Environ la moitié des séries.</li><li>Charges un peu plus légères.</li><li>3 à 4 reps en réserve.</li></ul><p>Le consensus d’experts ne fixe pas de fréquence précise ; il retient la baisse du nombre de séries, de reps, de jours et de la proximité de l’échec (<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10511399/\" target=\"_blank\" rel=\"noopener\">Bell et coll., 2023</a>). Les 4 à 8 semaines sont un repère pratique.</p>"
+        },
+        {
+          "title": "7. Les échelles de mouvements",
+          "chains": true,
+          "html": "<p>Les échelles servent surtout au début : apprendre un mouvement avec une version simple avant de le charger lourdement. Elles sont aussi dans l’onglet Exercices, où tu peux marquer « ma variante ».</p>"
+        },
+        {
+          "title": "8. Repères de force",
+          "html": "<p>Maximum sur une rep, en multiple de ton poids de corps (squat complet, développé avec pause sur la poitrine).</p><div class=\"tw\"><table class=\"guide-table\"><tr><th scope=\"col\">Niveau</th><th scope=\"col\">Squat H / F</th><th scope=\"col\">Développé couché H / F</th><th scope=\"col\">Soulevé de terre H / F</th></tr><tr><td>Débutant (6 mois à 2 ans)</td><td>1,25 × / 0,5–1 ×</td><td>1 × / 0,5 ×</td><td>1,5 × / 0,5–1 ×</td></tr><tr><td>Intermédiaire (2 ans et plus)</td><td>1,25–1,75 × / 1–1,5 ×</td><td>1–1,5 × / 0,5–0,75 ×</td><td>1,5–2,25 × / 1,25–1,75 ×</td></tr><tr><td>Avancé (5 ans et plus)</td><td>1,75–2,5 × / 1,5–1,75 ×</td><td>1,5–2 × / 0,75–1 ×</td><td>2,25–3 × / 1,75–2,25 ×</td></tr></table></div><p>Source : <a href=\"https://jeffnippard.com/blogs/news/how-strong-should-you-be-noob-to-freak-1\" target=\"_blank\" rel=\"noopener\">Jeff Nippard</a>. Ce sont des estimations d’entraîneur, pas des normes validées : la génétique, la taille et la technique les font beaucoup varier. Compare-toi surtout à toi-même.</p>"
+        }
+      ]
+    },
+    {
+      "title": "Sécurité dans la cage",
+      "items": [
+        {
+          "title": "Les barres de sécurité",
+          "html": "<ul><li><b>Squat :</b> règle-les juste sous ta position la plus basse. En cas d’échec, descends et pose la barre dessus.</li><li><b>Développé couché :</b> sans pareur, fais-le toujours dans la cage, sécurités juste sous la poitrine quand tu as le dos cambré. Garde les pouces autour de la barre.</li><li><b>Développé militaire :</b> sécurités à hauteur du haut de la poitrine.</li></ul><p>Fais un essai à la barre vide : elle ne doit pas toucher les sécurités pendant une rep normale.</p>"
+        },
+        {
+          "title": "Respirer et gainer",
+          "html": "<p>Sur les mouvements lourds, prends une grande inspiration par le ventre avant la descente, serre les abdominaux comme pour recevoir un coup, garde l’air pendant la rep, puis expire en haut. Le tronc reste rigide et protège le dos.</p><p>Si tu as un problème de tension artérielle ou de cœur, parle-en à ton médecin avant de soulever lourd.</p>"
+        },
+        {
+          "title": "Douleur ou courbature ?",
+          "html": "<ul><li><b>Courbature :</b> raideur diffuse dans le muscle, 1 à 3 jours après. Normale.</li><li><b>Douleur à arrêter :</b> vive, pointue, dans une articulation, ou qui empire pendant la série.</li></ul><p>Une douleur qui dure plus de quelques jours ou qui revient à chaque séance mérite l’avis d’un professionnel de la santé.</p>"
+        },
+        {
+          "title": "Erreurs fréquentes",
+          "html": "<ul><li>Monter la charge trop vite et perdre la technique.</li><li>Sauter les séries d’approche.</li><li>Faire beaucoup de poussée et peu de tirage.</li><li>Chercher l’échec à chaque série lourde.</li><li>Changer de programme toutes les deux semaines : garde-le au moins 8 à 12 semaines.</li><li>Négliger le sommeil : c’est pendant la récupération que le muscle se construit.</li></ul>"
+        }
+      ]
+    },
+    {
+      "title": "Sources",
+      "items": [
+        {
+          "title": "Études et programmes cités",
+          "html": "<ul><li><a href=\"https://acsm.org/resistance-training-guidelines-update-2026/\" target=\"_blank\" rel=\"noopener\">ACSM, prise de position 2026 sur l’entraînement en résistance</a></li><li><a href=\"https://sportrxiv.org/index.php/server/preprint/download/460/967/908\" target=\"_blank\" rel=\"noopener\">Pelland et coll., 2024 : volume, fréquence et résultats (prépublication)</a></li><li><a href=\"https://pubmed.ncbi.nlm.nih.gov/27102172/\" target=\"_blank\" rel=\"noopener\">Schoenfeld et coll., 2016 : fréquence et hypertrophie</a></li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC6724585\" target=\"_blank\" rel=\"noopener\">Lasevicius et coll., 2019 : 2 contre 3 séances par semaine</a></li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC5877330\" target=\"_blank\" rel=\"noopener\">Helms et coll., 2018 : charges par RPE</a></li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC10511399/\" target=\"_blank\" rel=\"noopener\">Bell et coll., 2023 : consensus sur la décharge</a></li><li><a href=\"https://www.anatomytrains.com/wp-content/uploads/manual/meta-analysis.pdf\" target=\"_blank\" rel=\"noopener\">Simic et coll., 2012 : étirements statiques avant l’effort</a></li><li><a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC7558980\" target=\"_blank\" rel=\"noopener\">Ribeiro et coll., 2020 : séries d’approche</a></li><li><a href=\"https://dxpprod.nsca.com/contentassets/61d813865e264c6e852cadfe247eae52/nsca_training_load_chart.pdf\" target=\"_blank\" rel=\"noopener\">NSCA : table des charges</a></li><li><a href=\"https://stronglifts.com/stronglifts-5x5/workout-program/\" target=\"_blank\" rel=\"noopener\">StrongLifts 5×5</a></li><li><a href=\"https://barbell-logic.com/starting-strength-novice-linear-progression/\" target=\"_blank\" rel=\"noopener\">Progression linéaire pour débutant (Barbell Logic)</a></li><li><a href=\"https://www.liftosaur.com/programs/gzclp\" target=\"_blank\" rel=\"noopener\">GZCLP</a></li><li><a href=\"https://thefitness.wiki/5-3-1-primer/\" target=\"_blank\" rel=\"noopener\">5/3/1 (résumé)</a></li><li><a href=\"https://rippedbody.com/progression/\" target=\"_blank\" rel=\"noopener\">RippedBody : modèles de progression</a></li><li><a href=\"https://jeffnippard.com/blogs/news/how-strong-should-you-be-noob-to-freak-1\" target=\"_blank\" rel=\"noopener\">Jeff Nippard : repères de force</a></li></ul><p>Ce site donne des informations générales. Il ne remplace pas l’avis d’un professionnel de la santé.</p>"
+        }
+      ]
+    }
+  ]
+}

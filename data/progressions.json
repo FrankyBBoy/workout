@@ -1,0 +1,64 @@
+{
+  "families": [
+    {"name":"Jambes","chains":["squat","unilateral","charniere","fessiers","ischios"],"categories":["Mollets"]},
+    {"name":"Poussée","chains":["developpe-couche","developpe-vertical","dips"]},
+    {"name":"Tirage","chains":["tractions","rowing"]},
+    {"name":"Bras & épaules","chains":[],"categories":["Épaules","Biceps","Triceps"]},
+    {"name":"Abdos & gainage","chains":["roue","releves"],"categories":["Abdos / Gainage"]}
+  ],
+  "chains": [
+    {"id":"squat","name":"Squat","steps":[
+      "Squat au poids du corps",
+      "Goblet squat",
+      "Box squat",
+      "Squat arrière",
+      {"main":"Squat avec pause","alts":["Squat avant"]}]},
+    {"id":"unilateral","name":"Fentes et squat bulgare","steps":[
+      "Step-up",
+      "Fentes arrière",
+      "Fentes marchées",
+      "Squat bulgare",
+      "Squat bulgare à la barre"]},
+    {"id":"charniere","name":"Soulevé de terre","steps":[
+      "Soulevé de terre roumain aux haltères",
+      "Soulevé de terre roumain",
+      "Rack pull",
+      {"main":"Soulevé de terre","alts":["Soulevé de terre sumo"]}]},
+    {"id":"fessiers","name":"Pont et hip thrust","steps":[
+      "Pont fessier",
+      "Hip thrust à la barre"]},
+    {"id":"ischios","name":"Nordic curl","steps":[
+      "Nordic assisté",
+      "Nordic curl"]},
+    {"id":"developpe-couche","name":"Développé couché","steps":[
+      "Pompes",
+      {"main":"Développé couché aux haltères","alts":["Développé incliné aux haltères"]},
+      {"main":"Développé couché","alts":["Développé incliné","Développé serré"]},
+      "Développé couché avec pause"]},
+    {"id":"developpe-vertical","name":"Développé vertical","steps":[
+      {"main":"Développé assis aux haltères","alts":["Développé Arnold"]},
+      "Développé militaire",
+      "Push press"]},
+    {"id":"dips","name":"Dips","steps":[
+      "Dips assistés",
+      "Dips",
+      "Dips lestés"]},
+    {"id":"tractions","name":"Tractions","steps":[
+      {"main":"Tractions négatives","alts":["Tractions assistées"]},
+      {"main":"Tractions","alts":["Chin-ups"]},
+      "Tractions lestées"]},
+    {"id":"rowing","name":"Rowing","steps":[
+      "Rowing inversé",
+      {"main":"Rowing un bras","alts":["Rowing poitrine appuyée"]},
+      "Rowing à la barre",
+      "Pendlay row"]},
+    {"id":"roue","name":"Roue abdominale","steps":[
+      "Planche",
+      "Roue abdominale à genoux",
+      "Roue abdominale debout"]},
+    {"id":"releves","name":"Relevés suspendu","steps":[
+      "Relevés de genoux suspendu",
+      "Relevés de jambes suspendu",
+      "Orteils à la barre"]}
+  ]
+}
