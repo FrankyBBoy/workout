@@ -3,6 +3,7 @@ import { esc } from "./util.js";
 import { data } from "./data.js";
 import { loadProfile, saveProfile } from "./storage.js";
 import { unit, setup, convert, fmt, oneRepMax, platesPerSide, roundTo } from "./units.js";
+import { historyHTML, forget, exportData, importData, today } from "./journal.js";
 
 const el = document.getElementById("outils");
 
@@ -100,12 +101,23 @@ function platesResultHTML(target, bar, u) {
     '<p class="muted">Disques supposés : ' + setup(u).plates.map(fmt).join(", ") + " " + u + ".</p>";
 }
 
+/* ---------- Historique et sauvegarde ---------- */
+
+function journalHTML() {
+  return '<h2>Mon historique</h2><div id="o-hist">' + historyHTML() + "</div>" +
+    "<h2>Sauvegarder mes données</h2>" +
+    '<p class="muted">Ton historique, ton programme et tes réglages restent dans ce navigateur. Exporte-les de temps en temps : un nettoyage du navigateur les efface, et ils ne passent pas tout seuls d’un appareil à l’autre.</p>' +
+    '<div class="form"><button type="button" class="btn" id="o-export">Exporter (fichier)</button>' +
+    '<label class="btn file-btn">Importer un fichier<input type="file" id="o-import" accept=".json,application/json" class="sr-only"></label></div>' +
+    '<p class="muted" id="o-io" role="status"></p>';
+}
+
 /* ---------- Rendu et événements ---------- */
 
 export function renderTools() {
   const p = loadProfile();
   const u = unit();
-  el.innerHTML = settingsHTML(p, u) + rmHTML(u) + standardsHTML(p, u) + platesHTML(u);
+  el.innerHTML = settingsHTML(p, u) + rmHTML(u) + standardsHTML(p, u) + platesHTML(u) + journalHTML();
 }
 
 function refreshStandards() {
@@ -126,6 +138,39 @@ export function initTools() {
     if (t.id === "o-unit") { saveProfile({ unit: t.value }); renderTools(); }
     if (t.id === "o-sex") { saveProfile({ sex: t.value }); refreshStandards(); }
     if (t.id === "o-bar") updatePlates();
+    if (t.id === "o-import" && t.files && t.files[0]) {
+      t.files[0].text().then((text) => {
+        const n = importData(text);
+        renderTools();
+        document.getElementById("o-io").textContent = n < 0
+          ? "Ce fichier n’est pas un export de ce site."
+          : "Import terminé ✓ " + n + " exercice" + (n > 1 ? "s" : "") + " dans l’historique importé.";
+      });
+    }
+  });
+  el.addEventListener("click", (ev) => {
+    const b = ev.target.closest("button");
+    if (!b) return;
+    if (b.id === "o-export") {
+      const blob = new Blob([exportData()], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "musculation-" + today() + ".json";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      document.getElementById("o-io").textContent = "Fichier exporté ✓";
+    } else if (b.dataset.forget) {
+      // Deux touches : la première demande confirmation dans le bouton lui-même.
+      if (b.dataset.sure) {
+        forget(b.dataset.forget);
+        document.getElementById("o-hist").innerHTML = historyHTML();
+      } else {
+        b.dataset.sure = "1";
+        b.textContent = "Toucher encore pour effacer";
+      }
+    }
   });
   el.addEventListener("input", (ev) => {
     const t = ev.target;

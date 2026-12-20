@@ -2,7 +2,7 @@
 // Stratégie « réseau d'abord » : en ligne, tu as toujours la dernière version ;
 // hors ligne, la dernière copie enregistrée est utilisée.
 // Change VERSION pour forcer le nettoyage de l'ancien cache.
-const VERSION = "v3";
+const VERSION = "v4";
 const CACHE = "musculation-" + VERSION;
 
 const CORE = [
@@ -23,6 +23,7 @@ const CORE = [
   "js/timer.js",
   "js/tools.js",
   "js/units.js",
+  "js/journal.js",
   "js/pwa.js",
   "data/exercises.json",
   "data/guide.json",

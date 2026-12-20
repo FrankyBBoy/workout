@@ -182,14 +182,14 @@ export function doseOf(prog, it) {
   const c = cfg();
   const e = byName(it.n);
   if (!e || (it.k !== "main" && it.k !== "acc")) return null;
-  if (e.pattern === "gainage") return { text: e.prescription, sets: 3, rest: 60 };
+  if (e.pattern === "gainage") return { text: e.prescription, sets: 3, rest: 60, reps: null };
   const role = ROLE[it.sl[0]];
   const d = role === "principal" && prog.s.level === "1" ? c.dose.beginnerPrincipal : c.dose[role][prog.s.goal];
   let unit = ((e.prescription || "").match(/par (jambe|côté|bras)/) || [""])[0];
   unit = unit ? " " + unit : "";
   const rest = d.rest >= 120 ? (d.rest / 60).toString().replace(".", ",") + " min" : d.rest + " s";
   const sets = Math.max(1, d.sets + (it.x || 0));
-  return { text: sets + " × " + d.reps + unit + " · RIR " + d.rir + " · repos " + rest, sets, rest: d.rest };
+  return { text: sets + " × " + d.reps + unit + " · RIR " + d.rir + " · repos " + rest, sets, rest: d.rest, reps: d.reps };
 }
 
 /** Durée estimée d'un jour, en minutes. */

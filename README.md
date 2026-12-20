@@ -8,7 +8,7 @@ Même architecture que [calithenics-workout](https://github.com/FrankyBBoy/calit
 
 1. **Base, bibliothèque et guide** : fait (onglets Exercices et Guide).
 2. **Programme et progression** : fait. Générateur de semaine (2 à 5 séances, 45 min à 1 h 15), onglet Programme avec minuteur et séries d'approche, onglet Progression (kg ou lb, 1RM, repères de force, disques à mettre sur la barre).
-3. **Journal des charges** : saisie des séries, prochaine charge proposée, historique, export et import.
+3. **Journal des charges** : fait. Saisie des séries dans chaque fiche du programme, prochaine charge proposée, historique avec 1RM estimé, export et import d'un fichier.
 
 ## Structure
 
@@ -38,6 +38,7 @@ js/
   timer.js            minuteur de repos
   tools.js            onglet Progression : réglages, 1RM, repères, disques
   units.js            kg / lb, arrondis, disques, séries d'approche
+  journal.js          journal des charges : saisie, prochaine charge, historique, export / import
 ```
 
 ## Ajouter ou modifier un exercice
@@ -86,6 +87,16 @@ Tout reste dans `localStorage` :
 - `muscu_programme` : programme de la semaine (format décrit dans `js/generator.js`).
 - `muscu_fait` : cases cochées par jour.
 - `muscu_charges` : charge de travail des mouvements principaux, `{ id: { v, u } }`.
+- `muscu_journal` : séries notées, `{ id: [ { d: "AAAA-MM-JJ", u: "kg", s: [ { w, r } ] } ] }`, une entrée par jour et par exercice.
+
+## Prochaine charge proposée
+
+Calculée dans `js/journal.js` à partir de la dernière séance notée :
+
+- **Principal, niveau Débutant (progression linéaire)** : toutes les séries réussies → + 2,5 kg (5 lb) au haut du corps, + 5 kg (10 lb) au squat et au soulevé de terre. Trois séances de suite sans réussir la même charge → recul de 10 %.
+- **Autres cas (double progression)** : toutes les séries au haut de la fourchette → + le plus petit pas ; sinon même charge et une rep de plus.
+
+L'onglet Progression exporte et importe toutes les données `muscu_*` dans un fichier JSON (le journal importé est fusionné, le reste est remplacé).
 
 ## Mode hors ligne
 

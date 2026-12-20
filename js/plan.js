@@ -7,6 +7,7 @@ import { generateProgram, replaceAt, doseOf, minutesOf, weeklySets, dayKeys } fr
 import { loadProfile, saveProfile, loadProgram, saveProgram, loadDone, saveDone, loadLoads, saveLoad } from "./storage.js";
 import { timerHTML, handleTimerClick } from "./timer.js";
 import { unit, setup, convert, fmt, warmupSets, platesText } from "./units.js";
+import { logHTML, readLog, logSets, suggestNext } from "./journal.js";
 
 const el = document.getElementById("plan");
 let prog = null;
@@ -86,10 +87,12 @@ function dayChipsHTML() {
 }
 
 /** Bloc des séries d'approche, pour le premier mouvement principal de la séance. */
-function warmupHTML(e) {
+function warmupHTML(e, plan) {
   const u = unit();
   const saved = loadLoads()[e.id];
-  const v = saved ? Math.round(convert(saved.v, saved.u, u) * 100) / 100 : "";
+  // Sans charge entrée ici, on part de la prochaine charge proposée par le journal.
+  const sug = saved ? null : suggestNext(e.id, plan, u);
+  const v = saved ? Math.round(convert(saved.v, saved.u, u) * 100) / 100 : (sug && sug.w ? sug.w : "");
   let h = '<div class="wu"><label class="wu-label">Charge de travail (' + u + ')' +
     ' <input type="number" inputmode="decimal" min="0" step="' + setup(u).step / 2 + '" class="wu-in" data-load="' + esc(e.id) + '" value="' + v + '"></label>';
   h += '<div class="wu-out" data-wu="' + esc(e.id) + '">' + warmupListHTML(v) + "</div></div>";
@@ -121,6 +124,12 @@ function swapHTML(e, i) {
   return '<div class="swap">' + btn(-1, "Plus facile", "Facile", "▼") + replace + btn(1, "Plus difficile", "Difficile", "▲") + "</div>";
 }
 
+/** Ce que le journal doit savoir d'un élément : plage de reps, séries, principal, progression linéaire. */
+function planOf(it, d) {
+  const principal = it.k === "main";
+  return { reps: d.reps, sets: d.sets, principal, linear: principal && prog.s.level === "1" };
+}
+
 function itemHTML(it, i, firstMain) {
   const e = byName(it.n);
   const d = doseOf(prog, it);
@@ -128,10 +137,12 @@ function itemHTML(it, i, firstMain) {
   const lv = data.generator.levels[prog.s.level];
   const rx = d ? d.text : e.prescription;
   let extra = "";
-  if (d && e.pattern !== "gainage") {
+  const plan = d && d.reps ? planOf(it, d) : null;
+  if (plan) {
     extra += '<p class="rx"><b>Progression :</b> ' + esc(it.k === "main" ? lv.progression.principal : lv.progression.other) + "</p>";
+    if (firstMain) extra += warmupHTML(e, plan);
+    extra += logHTML(e.id, plan, i);
   }
-  if (firstMain) extra += warmupHTML(e);
   return '<div class="item' + (isDone ? " fait" : "") + '">' +
     '<label class="check-zone"><input type="checkbox" class="check" data-d="' + i + '"' + (isDone ? " checked" : "") + ' aria-label="Fait : ' + esc(e.name) + '"></label>' +
     '<details data-ex="' + esc(e.id) + '"' + (firstMain ? ' data-first' : "") + '><summary><span>' + nameHTML(e.id) +
@@ -267,6 +278,20 @@ export function initPlan() {
       done[day] = [];
       persist();
       renderPlan();
+    } else if (b.dataset.save) {
+      const i = +b.dataset.save;
+      const box = b.closest(".log");
+      const ok = logSets(prog.d[day][i].n, readLog(box));
+      if (ok) {
+        uncheck(i);
+        done[day].push(i);
+        persist();
+        rerenderInPlace(b, i);
+        const st = cardAt(i) && cardAt(i).querySelector(".log-status");
+        if (st) st.textContent = "Noté aujourd’hui ✓";
+      } else {
+        box.querySelector(".log-status").textContent = "Entre au moins les reps d’une série.";
+      }
     } else if (b.dataset.sw) {
       const i = +b.dataset.sw;
       prog.d[day][i].n = b.dataset.to;
