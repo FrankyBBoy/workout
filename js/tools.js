@@ -54,7 +54,7 @@ function standardsHTML(p, u) {
   const maxes = p.max || {};
   let h = "<h2>Repères de force</h2>" +
     '<p class="muted">Entre ton 1RM (réel ou estimé) pour voir où tu te situes, en multiple de ton poids de corps. Ce sont des estimations d’entraîneur, pas des normes : compare-toi surtout à toi-même.</p>';
-  if (!p.bw) h += '<p class="rx">Entre ton poids de corps dans « Mes réglages » pour voir tes repères.</p>';
+  h += '<p class="rx" id="o-bw-hint"' + (p.bw ? " hidden" : "") + '>Entre ton poids de corps dans « Mes réglages » pour voir tes repères.</p>';
   h += '<div class="std">';
   st.lifts.forEach((l, k) => {
     const m = maxes[l.id];
@@ -112,6 +112,8 @@ function refreshStandards() {
   const p = loadProfile();
   const u = unit();
   const sex = p.sex === "f" ? "f" : "h";
+  const hint = document.getElementById("o-bw-hint");
+  if (hint) hint.hidden = !!p.bw;
   data.standards.lifts.forEach((l, k) => {
     const box = document.getElementById("o-std-" + k);
     if (box) box.innerHTML = standardLine(l, num(document.getElementById("o-max-" + k).value), p, sex, u);
