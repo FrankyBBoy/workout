@@ -2,7 +2,7 @@
 // Stratégie « réseau d'abord » : en ligne, tu as toujours la dernière version ;
 // hors ligne, la dernière copie enregistrée est utilisée.
 // Change VERSION pour forcer le nettoyage de l'ancien cache.
-const VERSION = "v2";
+const VERSION = "v3";
 const CACHE = "musculation-" + VERSION;
 
 const CORE = [
@@ -55,7 +55,8 @@ self.addEventListener("fetch", (event) => {
   const req = event.request;
   if (req.method !== "GET" || new URL(req.url).origin !== self.location.origin) return;
   event.respondWith(
-    fetch(req)
+    // « no-cache » : le navigateur revalide sa copie auprès du serveur (GitHub Pages la garde 10 min sinon).
+    fetch(req, { cache: "no-cache" })
       .then((res) => {
         if (res.ok) {
           const copy = res.clone();
